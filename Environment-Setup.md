@@ -1,12 +1,16 @@
 # Tasks
 
+- The world origin will be room corner
 - Move the table onto the floor
+  - Table is 66 x 66 x 10 cm
+  - 35 cm clearance from back and right walls
 - Add 4 links and joints to the world link:
   - Back wall
   - Right wall
   - Floor
   - Conveyor
 - Replace UR macro with ABB IRB120
+  - Base center is 22 cm forward from the table back edge, 33 cm left from the table right edge
 
 - Generate new MoveIt Config package with new URDF and robot
   
