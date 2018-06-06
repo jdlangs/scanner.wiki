@@ -46,7 +46,7 @@
 ```
   <group unless="$(arg sim)">
     <include file="$(find abb_irb120_support)/launch/robot_interface_download_irb120.launch" >
-      <arg name="robot_ip" value="$(arg robot_ip)"/>
+      <arg name="robot_ip" value="192.168.125.1"/>
     </include>
   </group>
 ```
