@@ -42,7 +42,7 @@
     - `joint_6`
   - The `moveit_planning_execution.launch` file will have lots of changes from the exercise:
     - Rename `myworkcell_moveit_config` references to `abb_workcell_moveit_config` whereever you find them
-    - Instead of the `<group>` where `sim` is false where the UR bringup is, use this:
+    - Instead of the `<group>` where `sim` is false (i.e., unless sim) where the UR bringup is, use this:
 ```
   <group unless="$(arg sim)">
     <include file="$(find abb_irb120_support)/launch/robot_interface_download_irb120.launch" >
