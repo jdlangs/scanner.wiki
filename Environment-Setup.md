@@ -13,6 +13,12 @@
   - Floor
   - Conveyor (a box link in front of the robot table, running in the Y direction)
     - Make the origin (+1.1m, +0.3m, 0.0m) X,Y,Z relative to world
+    - To make links different colors add to the `<visual>` tag:
+```
+<material name="Gray">
+  <color rgba="0.5 0.5 0.5 1.0"/>
+</material>
+```
 
 - Replace UR macro with ABB IRB120
   - Check you've clone the `abb_experimental` repository in your workspace
