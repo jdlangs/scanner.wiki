@@ -17,6 +17,8 @@
 - Replace UR macro with ABB IRB120
   - Base center is 22 cm forward from the table back edge, 33 cm left from the table right edge
 
+- Use `roslaunch myworkcell_support urdf.launch` to check everything is in the right place.
+
 - Generate new MoveIt Config package with new URDF and robot
   
 - Clone the ROS-Industrial ABB repository into your workspace `src` folder
