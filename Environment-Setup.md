@@ -14,4 +14,5 @@
 
 - Generate new MoveIt Config package with new URDF and robot
   
-- Clone the ROS-Industrial ABB repository: https://github.com/ros-industrial/abb
+- Clone the ROS-Industrial ABB repository into your workspace `src` folder
+    - https://github.com/ros-industrial/abb
