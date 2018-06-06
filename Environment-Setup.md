@@ -45,7 +45,7 @@
     - Instead of the `<group>` where `sim` is false (i.e., unless sim) where the UR bringup is, use this:
 ```
   <group unless="$(arg sim)">
-    <include file="$(find abb_irb120_support)/launch/robot_interface_download_irb120.launch" >
+    <include file="$(find abb_irb120_support)/launch/robot_interface_download_irb120_3_58.launch" >
       <arg name="robot_ip" value="192.168.125.1"/>
     </include>
   </group>
