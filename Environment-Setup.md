@@ -33,3 +33,10 @@
 - Generate new MoveIt Config package with new URDF and robot
   - `roslaunch moveit_setup_assistant setup_assistant.launch`
   - Select a new package name in your workspace: `abb_workcell_moveit_config`
+  - IMPORTANT: The final steps in the create MoveIt package will use different joint names with this setup:
+    - `joint_1`
+    - `joint_2`
+    - `joint_3`
+    - `joint_4`
+    - `joint_5`
+    - `joint_6`
