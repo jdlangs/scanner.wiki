@@ -11,7 +11,8 @@
   - Back wall
   - Right wall
   - Floor
-  - Conveyor (a box link in front of the robot table, running in the Y direction
+  - Conveyor (a box link in front of the robot table, running in the Y direction)
+    - Make the origin (+1.1m, +0.3m, 0.0m) X,Y,Z relative to world
 
 - Replace UR macro with ABB IRB120
   - Base center is 22 cm forward from the table back edge, 33 cm left from the table right edge
