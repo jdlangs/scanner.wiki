@@ -19,6 +19,7 @@
   - Install the ABB repository: `sudo apt install ros-kinetic-abb`
   - Replace the `ur_description` package with `abb_irb120_support`
   - Replace the UR xacro macro with `irb120_3_58_macro.xacro`
+  - Change the macro call from `ur` to `abb_irb120_3_58` and remove the `joint_limited` argument
   - Base center is 22 cm forward from the table back edge, 33 cm left from the table right edge
 
 - Use `roslaunch myworkcell_support urdf.launch` to check everything is in the right place.
