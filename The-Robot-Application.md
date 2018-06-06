@@ -1,3 +1,10 @@
+# References
+
+The [roscpp overview page](http://wiki.ros.org/roscpp/Overview) will be very useful as a reference for:
+  - [Publishers/Subscribers](http://wiki.ros.org/roscpp/Overview/Publishers%20and%20Subscribers)
+  - [Services](http://wiki.ros.org/roscpp/Overview/Services)
+  - [Parameters](http://wiki.ros.org/roscpp/Overview/Parameter%20Server)
+
 # Setup scanner node
 
 - Clone the `scanner` repo to your workspace
