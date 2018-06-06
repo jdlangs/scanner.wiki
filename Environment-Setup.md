@@ -11,7 +11,8 @@
   - Back wall
   - Right wall
   - Floor
-  - Conveyor
+  - Conveyor (a box link in front of the robot table, running in the Y direction
+
 - Replace UR macro with ABB IRB120
   - Base center is 22 cm forward from the table back edge, 33 cm left from the table right edge
 
