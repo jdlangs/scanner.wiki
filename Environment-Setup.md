@@ -1,6 +1,9 @@
-# Tasks
+# Assumptions
 
 - The world origin will be room corner
+
+# Tasks
+
 - Move the table onto the floor
   - Table is 66 x 66 x 10 cm
   - 35 cm clearance from back and right walls
