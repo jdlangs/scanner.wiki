@@ -33,6 +33,3 @@
 - Generate new MoveIt Config package with new URDF and robot
   - `roslaunch moveit_setup_assistant setup_assistant.launch`
   - Select a new package name in your workspace: `abb_workcell_moveit_config`
-  
-- Clone the ROS-Industrial ABB repository into your workspace `src` folder
-    - https://github.com/ros-industrial/abb
