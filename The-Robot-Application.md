@@ -13,6 +13,7 @@
     - Remove plane segmentation step
     - Debug this by calling the get_scan service manually through RQt and observing the filtered cloud in rviz
   - Compute the pick location (centroid of the filtered cloud)
+    - Use pcl's [compute3DCentroid](http://docs.pointclouds.org/1.8.1/group__common.html#ga26f5d53ac5362b04a5c8ed68c4c39038) function
   - Create a Pose publisher type and publish the pick location
 
 # Modify the Scan-And-Plan node
